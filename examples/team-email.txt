@@ -1,0 +1,55 @@
+THE BRASS FOX QUIZ LEAGUE
+
+The Brass Fox · 12 Lantern Row, Kota Harapan · Sunday 29 November 2026
+
+HELLO, {{first_name}}
+
+Twelve teams, one chalkboard. Week 12 is the season finale of the Autumn League at The Brass Fox: eight rounds, eighty points on the table, four teams in the trophy race, and one chalkboard that never lies. The Know-It-Alls lead on 68, Quizteama Aguilera trail by two, and every captain gets the same assignment: a table, a position, the round scores and the house rules, in the email, on the page and on the printed scoresheet.
+
+12 teams · 8 rounds · 701 of 960 points scored · 4 in the trophy race
+
+The trophy race: 4 teams, two points between first and second
+
+1. The Know-It-Alls, Mara Quinn, 68 points. Best round History, 10.
+
+2. Quizteama Aguilera, Dev Patel, 66 points. Best round Music, 10.
+
+3. The Chalkboard Heroes, Tom Okafor, 63 points. Best round General Knowledge, 9.
+
+4. Smarty Pints, Elin Bergström, 62 points. Best round Pictures, 9.
+
+The Wipeout is double points, so the trophy is still any of these four teams' to lose. The chalk decides, and the chalk never lies.
+
+THE LEAGUE TABLE
+
+Pos | Team | Captain | Points | Best round | Standing
+1 | The Know-It-Alls | Mara Quinn | 68 | History, 10 | trophy race
+2 | Quizteama Aguilera | Dev Patel | 66 | Music, 10 | trophy race
+3 | The Chalkboard Heroes | Tom Okafor | 63 | General Knowledge, 9 | trophy race
+4 | Smarty Pints | Elin Bergström | 62 | Pictures, 9 | trophy race
+5 | The Answer Is Always C | Joe Ferreira | 61 | History, 9 | mid-table
+6 | Trivia Newton John | Priya Nair | 60 | Music, 9 | mid-table
+7 | The Quizzard of Oz | Sam Whitfield | 59 | Sport, 9 | mid-table
+8 | Les Quizerables | Anaïs Dubois | 57 | Music, 8 | mid-table
+9 | The Fact Hunters | Leo Tanaka | 54 | History, 9 | pride round
+10 | Quiz Khalifa | Omar Haddad | 53 | Geography, 9 | pride round
+11 | The Brass Foxes | Ruth Adler | 52 | Sport, 8 | pride round
+12 | The Daily Doubles | Nina Petrova | 46 | Pictures, 7 | pride round
+
+THE HOUSE RULES
+
+1. Phones in the basket at 19:30. A phone on the table forfeits the round, no exceptions, no appeals, not even for the quizmaster's mother.
+2. One answer sheet per team, written in ink. The quizmaster reads what is written, not what was meant, and spelling counts when the answer is a name.
+3. No shouting out. An answer heard by another table is an answer given to every table, and the round is void for all of them.
+4. The Wipeout is the last round, double points, and no conferring once the question has been read twice. The chalk decides.
+5. The quizmaster's word is final, including when it is wrong, which is how this league has run for eleven weeks, and how it will run tonight.
+
+The chalk goes up at 19:30 and the first question follows it. Arrive at your table by 19:15, so the board is full before the first round starts.
+
+See the standings (https://brassfox.example/standings)
+
+The Brass Fox Quiz League · 12 Lantern Row, Kota Harapan · Sunday 29 November 2026, 19:30 to 22:30 · Twelve teams, one chalkboard
+
+One league file rendered this, team email, league page, scoresheets and team cards, with Hyper Elements.
+
+You receive table assignments because you captain a team in The Brass Fox Quiz League. Unsubscribe ({{unsubscribe_url}})
