@@ -1,4 +1,5 @@
-# Competition submission, QUIZ NIGHT (to be posted 29 Nov 2026)
+# Competition submission, QUIZ NIGHT — POSTED 29 Nov 2026 as Discussion #410
+https://github.com/hyper-elements/hyper-elements/discussions/410
 
 Target: GitHub Discussions, **Challenge Submissions** in `hyper-elements/hyper-elements`
 Repository: https://github.com/dunoil/quiz-night
